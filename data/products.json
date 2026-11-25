@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P100",
+    "name": "Trail Bottle",
+    "category": "Outdoor",
+    "price_usd": 18.0,
+    "active": true
+  },
+  {
+    "id": "P200",
+    "name": "Canvas Tote",
+    "category": "Accessories",
+    "price_usd": 14.0,
+    "active": true
+  },
+  {
+    "id": "P300",
+    "name": "Desk Lamp",
+    "category": "Home",
+    "price_usd": 32.0,
+    "active": true
+  },
+  {
+    "id": "P400",
+    "name": "Travel Notebook",
+    "category": "Stationery",
+    "price_usd": 12.0,
+    "active": true
+  }
+]
