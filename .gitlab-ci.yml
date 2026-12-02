@@ -1,0 +1,9 @@
+stages: [test]
+
+accessibility_check:
+  stage: test
+  image: alpine:3.22
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+  script:
+    - grep -Fx "Keyboard navigation must be tested." docs/accessibility-guide.md
