@@ -2,5 +2,5 @@
 
 
 
-Review checklist: pending.
+Review checklist: verify visible focus.
 
