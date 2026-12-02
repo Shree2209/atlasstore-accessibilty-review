@@ -4,5 +4,5 @@ AtlasStore is a demo business. This page describes fictional delivery expectatio
 
 
 
-Pickup guidance: available at every location.
+Pickup guidance: available at participating locations only.
 
